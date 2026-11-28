@@ -1,4 +1,4 @@
-# Huawei E3372s HiLink dongle as an LTE backup WAN
+# HiLink LTE Failover: Huawei E3372s as a backup WAN
 
 Tools and notes for turning a Huawei **E3372s** USB LTE dongle (HiLink firmware) into an
 unattended backup internet line for a router or firewall: switch it out of "virtual CD"
