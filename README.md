@@ -1,5 +1,7 @@
 # HiLink LTE Failover: Huawei E3372s as a backup WAN
 
+<p align="center"><img src="docs/e3372s.jpg" alt="Huawei E3372s USB LTE dongle" width="320"></p>
+
 Tools and notes for turning a Huawei **E3372s** USB LTE dongle (HiLink firmware) into an
 unattended backup internet line for a router or firewall: switch it out of "virtual CD"
 mode, configure it through its web API (PIN, APN, no idle disconnect, LAN subnet) and plug it
@@ -19,6 +21,7 @@ The scripts use the Python standard library only (plus libusb for the mode switc
 | `scripts/hilink.py` | reads and configures the dongle via its API (status, PIN, APN, idle timeout, subnet) |
 | `device-info/*.xml` | API snapshot of the reference unit, identifiers redacted |
 | `firmware/README.md` | firmware version, why not to flash, fallback option |
+| `docs/e3372s.jpg` | photo of the dongle |
 
 ## Requirements
 
