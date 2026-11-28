@@ -14,6 +14,7 @@ The scripts use the Python standard library only (plus libusb for the mode switc
 |---|---|
 | `README.md` | this procedure |
 | `AGENTS.md` | instructions for AI coding agents working in this repo |
+| `LICENSE` | MIT license |
 | `scripts/hw_switch.py` | switches the dongle from "virtual CD" (12d1:1f01) to HiLink (12d1:14dc) via libusb |
 | `scripts/hilink.py` | reads and configures the dongle via its API (status, PIN, APN, idle timeout, subnet) |
 | `device-info/*.xml` | API snapshot of the reference unit, identifiers redacted |
@@ -118,3 +119,7 @@ git grep -nE '[0-9]{15}|([0-9A-F]{2}:){5}[0-9A-F]{2}'
 ## Sources
 
 - usb_modeswitch device database (Huawei 12d1:1f01 "HuaweiNewMode") – https://www.draisberghof.de/usb_modeswitch/
+
+## License
+
+[MIT](LICENSE). Use at your own risk: changing modem settings or firmware can make the dongle unusable.
