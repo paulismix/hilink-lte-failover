@@ -1,0 +1,13 @@
+# Device, SIM and subscriber identifiers (raw API dumps)
+device-info/private/
+# Local, vendor-specific or sensitive configs
+local/
+
+# Agent / editor state
+.claude/
+CLAUDE.local.md
+
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc

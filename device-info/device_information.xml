@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+<DeviceName>E3372</DeviceName>
+<SerialNumber>REDACTED</SerialNumber>
+<Imei>REDACTED</Imei>
+<Imsi></Imsi>
+<Iccid></Iccid>
+<Msisdn></Msisdn>
+<HardwareVersion>CL1E3372SM Ver.A</HardwareVersion>
+<SoftwareVersion>22.286.53.01.161</SoftwareVersion>
+<WebUIVersion></WebUIVersion>
+<MacAddress1>REDACTED</MacAddress1>
+<MacAddress2></MacAddress2>
+<ProductFamily>LTE</ProductFamily>
+<Classify>hilink</Classify>
+<supportmode>LTE|WCDMA|GSM</supportmode>
+<workmode>NO SERVICE</workmode>
+</response>

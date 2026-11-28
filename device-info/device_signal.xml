@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+<pci></pci>
+<sc></sc>
+<cell_id></cell_id>
+<rsrq></rsrq>
+<rsrp></rsrp>
+<rssi></rssi>
+<sinr></sinr>
+<rscp></rscp>
+<ecio></ecio>
+<mode></mode>
+</response>
